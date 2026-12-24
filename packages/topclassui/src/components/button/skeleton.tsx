@@ -13,7 +13,7 @@ export function ButtonSkeleton({
   return (
     <span
       className={cn(
-        'block animate-pulse rounded-control bg-surface motion-reduce:animate-none',
+        'block animate-pulse rounded-control bg-neutral-soft motion-reduce:animate-none',
         FORCED_EDGE,
         CONTROL_HEIGHT[size],
         SKELETON_WIDTH[size],
