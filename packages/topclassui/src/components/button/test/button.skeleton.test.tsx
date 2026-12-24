@@ -37,10 +37,10 @@ describe('ButtonSkeleton', () => {
     expect(classes({})).toEqual(classes({ size: BUTTON_DEFAULTS.size }))
   })
 
-  it('wears the same box as the control: the radius knob and a surface fill', () => {
+  it('wears the same box as the control: the radius knob, in the fill every other skeleton wears', () => {
     const list = classes({})
     expect(list).toContain('rounded-control')
-    expect(list).toContain('bg-surface')
+    expect(list.filter((c) => c.startsWith('bg-'))).toEqual(['bg-neutral-soft'])
   })
 
   it('stretches when the button it stands in for does', () => {

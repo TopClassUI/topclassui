@@ -59,8 +59,8 @@ export const MUTATIONS: Mutation[] = [
   {
     label: 'the skeleton stops pulsing',
     file: 'src/components/button/skeleton.tsx',
-    from: "        'block animate-pulse rounded-control bg-surface motion-reduce:animate-none',",
-    to: "        'block rounded-control bg-surface motion-reduce:animate-none',",
+    from: "        'block animate-pulse rounded-control bg-neutral-soft motion-reduce:animate-none',",
+    to: "        'block rounded-control bg-neutral-soft motion-reduce:animate-none',",
   },
   {
     label: 'the skeleton reserves one width at every size',

@@ -6,6 +6,14 @@ The format is: date, decision, why, and what it affects.
 
 ---
 
+## 2026-12-24 - ButtonSkeleton takes the fill of the other skeletons
+
+**Decision.** `ButtonSkeleton` is `bg-neutral-soft`, no longer the `bg-surface` of the PLAN 8 sample. Its size, radius, pulse and forced-colours line are unchanged.
+
+**Why.** `surface` is the page's own tint, so in light the shape almost disappears on a white page or card. Skeleton, Badge, Input, Card, Avatar, Table and Timeline already load in `neutral-soft`. `docs/figma/unit-1.md` left this move for after Unit 1.
+
+**Affects.** `src/components/button/skeleton.tsx` and `test/button.skeleton.test.tsx`.
+
 ## 2026-10-22 - globals.css leads the head, and /ar preloads its two Noto Sans Arabic faces itself
 
 **Decision.** Two changes to what the first paint waits for, in `apps/docs` only.
